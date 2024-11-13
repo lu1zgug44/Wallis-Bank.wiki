@@ -39,7 +39,7 @@ O sistema confirma o depósito.
 Um recibo é impresso para o usuário.
 O usuário pode optar por mais operações ou sair.
 
-4. Consulta de Extrato
+4. Consulta de Saldo
 
 Como Funciona:
 
